@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planner Semanal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Planner Semanal</h1>
+
+    <div class="top-info">
+      <span id="contador">0 tarefas concluídas</span>
+      <button id="toggleTheme">🌙</button>
+    </div>
+  </header>
+
+  <section class="progresso-container">
+    <div class="progresso-barra" id="progressoBarra"></div>
+  </section>
+
+
+  <main class="planner">
+
+    <div class="dia" data-dia="segunda">
+      <h2>Segunda</h2>
+      <button onclick="abrirModal('segunda')">+</button>
+      <div class="tarefas"></div>
+    </div>
+
+    <div class="dia" data-dia="terca">
+      <h2>Terça</h2>
+      <button onclick="abrirModal('terca')">+</button>
+      <div class="tarefas"></div>
+    </div>
+
+    <div class="dia" data-dia="quarta">
+      <h2>Quarta</h2>
+      <button onclick="abrirModal('quarta')">+</button>
+      <div class="tarefas"></div>
+    </div>
+
+    <div class="dia" data-dia="quinta">
+      <h2>Quinta</h2>
+      <button onclick="abrirModal('quinta')">+</button>
+      <div class="tarefas"></div>
+    </div>
+
+    <div class="dia" data-dia="sexta">
+      <h2>Sexta</h2>
+      <button onclick="abrirModal('sexta')">+</button>
+      <div class="tarefas"></div>
+    </div>
+
+    <div class="dia" data-dia="sabado">
+      <h2>Sábado</h2>
+      <button onclick="abrirModal('sabado')">+</button>
+      <div class="tarefas"></div>
+    </div>
+
+    <div class="dia" data-dia="domingo">
+      <h2>Domingo</h2>
+      <button onclick="abrirModal('domingo')">+</button>
+      <div class="tarefas"></div>
+    </div>
+
+  </main>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-content">
+      <h3>Nova Tarefa</h3>
+
+      <input type="text" id="titulo" placeholder="Título" />
+
+      <textarea id="descricao" placeholder="Descrição"></textarea>
+
+      <select id="prioridade">
+        <option value="baixa">Baixa</option>
+        <option value="media">Média</option>
+        <option value="alta">Alta</option>
+      </select>
+
+      <div class="acoes-modal">
+        <button onclick="salvarTarefa()">Salvar</button>
+        <button onclick="fecharModal()">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

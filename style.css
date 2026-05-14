@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f6f9ff;
+  color: #222;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.top-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.planner{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+
+.dia {
+  min-width: 0;
+  padding: 10px;
+  border-radius: 10px;
+
+  background: white;
+  border: 1px solid #d9d9d9;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+body.dark .dia {
+  background: #1f1f1f;
+}
+
+.dia h2 {
+  margin-bottom: 10px;
+}
+
+.dia button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.tarefa {
+  font-size: 12px;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+
+  background: white;
+  border: 1px solid #dcdcdc;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+body.dark .tarefa {
+  background: #2c2c2c;
+}
+
+.tarefa.concluida {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.alta {
+  border-left: 5px solid red;
+}
+
+.media {
+  border-left: 5px solid orange;
+}
+
+.baixa {
+  border-left: 5px solid green;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 16px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.progresso-container {
+  width: 100%;
+  height: 12px;
+  background: #ffffff;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.progresso-barra {
+  height: 100%;
+  width: 0%;
+  background: #4caf50;
+  border-radius: 20px;
+  transition: 0.3s;
+}
